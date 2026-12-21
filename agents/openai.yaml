@@ -1,0 +1,4 @@
+interface:
+  display_name: "WinnerFinder"
+  short_description: "分析 Shopify 竞品畅销榜、潜力新品、市场需求和选品机会，生成独立与多店看板"
+  default_prompt: "用 $winnerfinder 分析指定店铺和目标市场，完成 Phase 1–4，保留现有店铺并提供独立链接与总看板。"
